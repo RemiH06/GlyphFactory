@@ -8,7 +8,7 @@
 ╚██████╔╝███████╗██║   ██║     ██║  ██║
  ╚═════╝ ╚══════╝╚═╝   ╚═╝     ╚═╝  ╚═╝
                                        
-       by Hex (@RemiH06)          version 2.0
+       by RemLam (@RemiH06)          version 2.0
 ```
 
 ## General Description
