@@ -1,4 +1,4 @@
-![Made with JavaScript](https://forthebadge.com/images/badges/made-with-javascript.svg)
+![Made with JavaScript](https://raw.githubusercontent.com/RemiH06/ReadMyWidgets/main/badges/made-with-javascript.svg)
 
 ```ascii
  ██████╗ ██╗  ██╗   ██╗██████╗ ██╗  ██╗
