@@ -17,7 +17,7 @@ GlyphFactory is a standalone browser-based dot matrix editor for designing pixel
 
 Glyphs are designed on customizable grids (5×5 up to 25×25), saved to a local library, and exported as structured JSON for direct integration into the app.
 
-You can use it by clicking here: https://remih06.github.io/GlyphFactory/
+You can use it by clicking here: https://docs.remlam.dev/GlyphFactory/
 
 ```diff
 + No installation required. Open index.html with a local server and start designing
